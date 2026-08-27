@@ -1,0 +1,4970 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <meta name="theme-color" content="#24352a">
+
+  <meta id="metaDescription"
+        name="description"
+        content="السيد المغربي — مصمم ومطور رقمي">
+
+  <title>Elsayd Elmaghraby — Portfolio</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="11zon_cropped.png">
+<link rel="icon" type="image/png" sizes="16x16" href="11zon_cropped.png">
+<link rel="apple-touch-icon" href="11zon_cropped.png">
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Arabic: Cairo / English: Montserrat -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&family=Montserrat:wght@300;400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+  <!-- Material Symbols -->
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,0"
+        rel="stylesheet">
+
+<style>
+.fa-brands,
+.fa-solid {
+  font-family: "Font Awesome 6 Brands", "Font Awesome 6 Free" !important;
+}
+</style>
+  <style>
+    /* Arabic */
+:lang(ar) {
+  font-family: "Cairo", sans-serif;
+}
+:lang(en) {
+  font-family: "Montserrat", sans-serif;
+}
+.material-symbols-outlined {
+  font-family: "Material Symbols Outlined" !important;
+  font-style: normal;
+  font-weight: normal;
+  line-height: 1;
+}
+    /* =====================================================
+       VARIABLES
+    ===================================================== */
+
+   :root {
+  /* =========================
+     LIGHT THEME
+  ========================= */
+
+  --olive: #26382c;
+  --olive-2: #344b3b;
+  --olive-3: #4a624f;
+
+  --beige: #e7dcc7;
+  --cream: #f5f1e8;
+  --paper: #fffdf8;
+
+  --text: #202820;
+  --muted: #687168;
+
+  --gold: #b58b45;
+  --gold-light: #d0ad70;
+
+  --border: rgba(38, 56, 44, .13);
+
+  --soft-bg: #eee7d9;
+  --card-bg: #fffdf8;
+
+  --shadow:
+    0 20px 60px rgba(38, 56, 44, .10);
+
+  --radius: 28px;
+
+  --transition:
+    .35s cubic-bezier(.2,.8,.2,1);
+}
+
+
+/* =========================
+   DARK THEME
+========================= */
+
+body.dark {
+
+  --olive: #d9cdb5;
+  --olive-2: #c4b698;
+  --olive-3: #a99b7e;
+
+  --beige: #1b241d;
+  --cream: #0e140f;
+  --paper: #151c16;
+
+  --text: #f4f0e7;
+  --muted: #b1b7ae;
+
+  --gold: #d6b36b;
+  --gold-light: #e4c88d;
+
+  --border: rgba(255,255,255,.11);
+
+  --soft-bg: #192119;
+  --card-bg: #182019;
+
+  --shadow:
+    0 25px 80px rgba(0,0,0,.38);
+}
+
+    /* =====================================================
+       RESET
+    ===================================================== */
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+
+      font-family: "Cairo", sans-serif;
+
+      background: var(--cream);
+      color: var(--text);
+
+      line-height: 1.8;
+
+      overflow-x: hidden;
+
+      transition:
+        background .4s ease,
+        color .4s ease;
+    }
+
+
+    body.english {
+
+      font-family: "Montserrat", sans-serif;
+
+      line-height: 1.7;
+    }
+
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+
+    button {
+      font-family: inherit;
+    }
+
+
+    /* =====================================================
+       LOADER
+    ===================================================== */
+
+    #loader {
+
+      position: fixed;
+
+      inset: 0;
+
+      z-index: 99999;
+
+      background: var(--olive);
+
+      display: flex;
+
+      align-items: center;
+      justify-content: center;
+
+      transition:
+        opacity .7s ease,
+        visibility .7s ease;
+    }
+
+
+    #loader.hide {
+
+      opacity: 0;
+      visibility: hidden;
+    }
+
+
+    .loader-content {
+
+      text-align: center;
+
+      color: var(--beige);
+    }
+
+
+    .loader-logo {
+
+      width: 68px;
+      height: 68px;
+
+      border:
+        1px solid
+        rgba(255,255,255,.3);
+
+      border-radius: 50%;
+
+      display: grid;
+      place-items: center;
+
+      margin:
+        0 auto 20px;
+
+      font-family:
+        "Playfair Display",
+        serif;
+
+      font-size: 25px;
+
+      animation:
+        loaderPulse 1.5s infinite;
+    }
+
+
+    .loader-name {
+
+      font-size: 10px;
+
+      letter-spacing: 4px;
+
+      opacity: .65;
+    }
+
+
+    @keyframes loaderPulse {
+
+      50% {
+        transform: scale(1.08);
+      }
+
+    }
+
+
+    /* =====================================================
+       HEADER
+    ===================================================== */
+
+    header {
+
+      position: fixed;
+
+      top: 0;
+      right: 0;
+      left: 0;
+
+      z-index: 1000;
+
+      padding:
+        18px 5%;
+    }
+
+
+    .navbar {
+
+      max-width: 1250px;
+
+      margin: auto;
+
+      height: 68px;
+
+      padding:
+        0 18px;
+
+      border:
+        1px solid var(--border);
+
+      background:
+        color-mix(
+          in srgb,
+          var(--paper) 82%,
+          transparent
+        );
+
+      backdrop-filter: blur(18px);
+
+      border-radius: 100px;
+
+      display: flex;
+
+      align-items: center;
+      justify-content: space-between;
+
+      box-shadow:
+        0 10px 35px rgba(0,0,0,.04);
+    }
+
+
+    .brand {
+
+      display: flex;
+
+      align-items: center;
+
+      gap: 12px;
+
+      font-family:
+        "Playfair Display",
+        serif;
+
+      font-size: 18px;
+
+      font-weight: 700;
+    }
+
+
+    .brand-mark {
+
+      width: 40px;
+      height: 40px;
+
+      display: grid;
+      place-items: center;
+
+      border-radius: 50%;
+
+      background: var(--olive);
+
+      color: var(--beige);
+
+      font-family:
+        "Playfair Display",
+        serif;
+    }
+
+
+    .nav-links {
+
+      display: flex;
+
+      align-items: center;
+
+      gap: 27px;
+
+      font-size: 12px;
+
+      color: var(--muted);
+    }
+
+
+    .nav-links a {
+
+      position: relative;
+
+      transition:
+        var(--transition);
+    }
+
+
+    .nav-links a::after {
+
+      content: "";
+
+      position: absolute;
+
+      bottom: -7px;
+
+      inset-inline-end: 0;
+
+      width: 0;
+      height: 1px;
+
+      background: var(--gold);
+
+      transition:
+        var(--transition);
+    }
+
+
+    .nav-links a:hover {
+
+      color: var(--text);
+    }
+
+
+    .nav-links a:hover::after {
+
+      width: 100%;
+    }
+
+
+    .nav-actions {
+
+      display: flex;
+
+      align-items: center;
+
+      gap: 8px;
+    }
+
+
+    .icon-btn {
+
+      width: 40px;
+      height: 40px;
+
+      border:
+        1px solid var(--border);
+
+      border-radius: 50%;
+
+      background: transparent;
+
+      color: var(--text);
+
+      display: grid;
+      place-items: center;
+
+      cursor: pointer;
+
+      transition:
+        var(--transition);
+    }
+
+
+    .icon-btn:hover {
+
+      background: var(--olive);
+
+      color: var(--beige);
+
+      transform: translateY(-2px);
+    }
+
+
+    .language-btn {
+
+      width: auto;
+
+      padding:
+        0 15px;
+
+      border-radius: 100px;
+
+      font-size: 10px;
+
+      font-weight: 700;
+    }
+
+
+    .menu-btn {
+
+      display: none;
+    }
+
+
+    /* =====================================================
+       HERO
+    ===================================================== */
+
+    .hero {
+
+      min-height: 100vh;
+
+      position: relative;
+
+      display: flex;
+
+      align-items: center;
+
+      padding:
+        150px 7% 80px;
+
+      overflow: hidden;
+    }
+
+
+    .hero::before {
+
+      content: "";
+
+      position: absolute;
+
+      width: 600px;
+      height: 600px;
+
+      border-radius: 50%;
+
+      background:
+        radial-gradient(
+          circle,
+          rgba(185,151,91,.18),
+          transparent 65%
+        );
+
+      top: -180px;
+
+      inset-inline-start: -150px;
+    }
+
+
+    .hero-grid {
+
+      width: 100%;
+
+      max-width: 1250px;
+
+      margin: auto;
+
+      display: grid;
+
+      grid-template-columns:
+        1.1fr .9fr;
+
+      gap: 80px;
+
+      align-items: center;
+    }
+
+
+    .hero-content {
+
+      position: relative;
+
+      z-index: 2;
+    }
+
+
+    .eyebrow {
+
+      display: inline-flex;
+
+      align-items: center;
+
+      gap: 10px;
+
+      color: var(--gold);
+
+      font-size: 10px;
+
+      letter-spacing: 2px;
+
+      margin-bottom: 24px;
+    }
+
+
+    .eyebrow::before {
+
+      content: "";
+
+      width: 35px;
+      height: 1px;
+
+      background: var(--gold);
+    }
+
+
+    body.english .eyebrow::before {
+
+      order: 2;
+    }
+
+
+    .hero h1 {
+
+      font-family:
+        "Playfair Display",
+        serif;
+
+      font-size:
+        clamp(55px, 8vw, 105px);
+
+      line-height: .95;
+
+      letter-spacing: -4px;
+
+      margin-bottom: 28px;
+    }
+
+
+    body:not(.english) .hero h1 {
+
+      font-family:
+        "Playfair Display",
+        serif;
+    }
+
+
+    .hero h1 span {
+
+      display: block;
+
+      color: var(--olive);
+    }
+
+
+    .hero-description {
+
+      max-width: 570px;
+
+      color: var(--muted);
+
+      font-size: 13px;
+
+      margin-bottom: 34px;
+    }
+
+
+    .hero-buttons {
+
+      display: flex;
+
+      gap: 12px;
+
+      flex-wrap: wrap;
+    }
+
+
+    .btn {
+
+      min-height: 52px;
+
+      padding:
+        0 24px;
+
+      border-radius: 100px;
+
+      display: inline-flex;
+
+      align-items: center;
+      justify-content: center;
+
+      gap: 8px;
+
+      font-size: 11px;
+
+      transition:
+        var(--transition);
+
+      cursor: pointer;
+    }
+
+
+    .btn-primary {
+
+      background: var(--olive);
+
+      color: var(--beige);
+
+      box-shadow:
+        0 12px 30px
+        rgba(36,53,42,.18);
+    }
+
+
+    .btn-primary:hover {
+
+      transform:
+        translateY(-4px);
+    }
+
+
+    .btn-outline {
+
+      border:
+        1px solid var(--border);
+
+      color: var(--text);
+    }
+
+
+    .btn-outline:hover {
+
+      border-color:
+        var(--olive);
+
+      transform:
+        translateY(-4px);
+    }
+
+
+    /* =====================================================
+       HERO VISUAL
+    ===================================================== */
+
+    .hero-visual {
+
+      position: relative;
+
+      min-height: 520px;
+
+      display: flex;
+
+      align-items: center;
+      justify-content: center;
+    }
+
+
+    .visual-circle {
+
+      width: 390px;
+      height: 390px;
+
+      border-radius: 50%;
+
+      background: var(--beige);
+
+      border:
+        1px solid
+        rgba(185,151,91,.35);
+
+      position: relative;
+
+      display: grid;
+      place-items: center;
+
+      box-shadow:
+        0 30px 100px
+        rgba(36,53,42,.12);
+    }
+
+
+    .visual-circle::before {
+
+      content: "";
+
+      position: absolute;
+
+      inset: 22px;
+
+      border:
+        1px solid
+        rgba(185,151,91,.35);
+
+      border-radius: 50%;
+    }
+
+
+    .visual-monogram {
+
+      font-family:
+        "Playfair Display",
+        serif;
+
+      font-size: 120px;
+
+      color: var(--olive);
+
+      line-height: 1;
+
+      z-index: 2;
+    }
+
+
+    .orbit {
+
+      position: absolute;
+
+      width: 460px;
+      height: 460px;
+
+      border:
+        1px dashed
+        rgba(185,151,91,.5);
+
+      border-radius: 50%;
+
+      animation:
+        rotateOrbit 22s linear infinite;
+    }
+
+
+    .orbit::after {
+
+      content: "";
+
+      width: 13px;
+      height: 13px;
+
+      border-radius: 50%;
+
+      background: var(--gold);
+
+      position: absolute;
+
+      top: 40px;
+
+      inset-inline-end: 60px;
+    }
+
+
+    @keyframes rotateOrbit {
+
+      to {
+        transform: rotate(360deg);
+      }
+
+    }
+
+
+    .floating-card {
+
+      position: absolute;
+
+      padding:
+        16px 20px;
+
+      border-radius: 18px;
+
+      background: var(--paper);
+
+      border:
+        1px solid var(--border);
+
+      box-shadow:
+        var(--shadow);
+
+      font-size: 10px;
+
+      backdrop-filter:
+        blur(10px);
+    }
+
+
+    .card-one {
+
+      top: 70px;
+
+      inset-inline-end: 0;
+    }
+
+
+    .card-two {
+
+      bottom: 65px;
+
+      inset-inline-start: 0;
+    }
+
+
+    .card-number {
+
+      font-family:
+        "Playfair Display",
+        serif;
+
+      font-size: 28px;
+
+      color: var(--olive);
+
+      display: block;
+    }
+
+
+    /* =====================================================
+       GENERAL SECTIONS
+    ===================================================== */
+
+    section {
+
+      padding:
+        110px 7%;
+    }
+
+
+    .section-container {
+
+      max-width: 1250px;
+
+      margin: auto;
+    }
+
+
+    .section-heading {
+
+      display: flex;
+
+      align-items: end;
+
+      justify-content: space-between;
+
+      gap: 30px;
+
+      margin-bottom: 55px;
+    }
+
+
+    .section-title {
+
+      font-family:
+        "Playfair Display",
+        serif;
+
+      font-size:
+        clamp(38px, 5vw, 65px);
+
+      line-height: 1;
+
+      letter-spacing: -2px;
+    }
+
+
+    .section-title span {
+
+      color: var(--gold);
+    }
+
+
+    .section-description {
+
+      max-width: 420px;
+
+      color: var(--muted);
+
+      font-size: 11px;
+    }
+
+
+    /* =====================================================
+       ABOUT
+    ===================================================== */
+
+    .about {
+
+      background: var(--beige);
+    }
+
+
+    .about-grid {
+
+      display: grid;
+
+      grid-template-columns:
+        .8fr 1.2fr;
+
+      gap: 80px;
+
+      align-items: center;
+    }
+
+
+    .about-visual {
+
+      position: relative;
+
+      min-height: 470px;
+
+      border-radius:
+        var(--radius);
+
+      background: var(--olive);
+
+      overflow: hidden;
+
+      display: flex;
+
+      align-items: end;
+
+      justify-content: center;
+
+      padding: 40px;
+    }
+
+
+    .about-visual::before {
+
+      content: "";
+
+      position: absolute;
+
+      width: 300px;
+      height: 300px;
+
+      border:
+        1px solid
+        rgba(255,255,255,.2);
+
+      border-radius: 50%;
+
+      top: -100px;
+
+      inset-inline-start: -100px;
+    }
+
+
+    .about-letter {
+
+      font-family:
+        "Playfair Display",
+        serif;
+
+      font-size: 260px;
+
+      color:
+        rgba(233,223,205,.12);
+
+      line-height: .7;
+    }
+
+
+    .about-tag {
+
+      position: absolute;
+
+      top: 30px;
+
+      inset-inline-end: 30px;
+
+      color: var(--beige);
+
+      font-size: 10px;
+
+      letter-spacing: 2px;
+    }
+
+
+    .about-text h3 {
+
+      font-size: 25px;
+
+      line-height: 1.6;
+
+      margin-bottom: 20px;
+    }
+
+
+    .about-text p {
+
+      color: var(--muted);
+
+      font-size: 12px;
+
+      margin-bottom: 18px;
+    }
+
+
+    .signature {
+
+      font-family:
+        "Playfair Display",
+        serif;
+
+      font-size: 32px;
+
+      color: var(--olive);
+
+      margin-top: 30px;
+    }
+
+
+    /* =====================================================
+       STATS
+    ===================================================== */
+
+    .stats {
+
+      display: grid;
+
+      grid-template-columns:
+        repeat(4, 1fr);
+
+      border-top:
+        1px solid var(--border);
+
+      border-bottom:
+        1px solid var(--border);
+    }
+
+
+    .stat {
+
+      padding:
+        35px 25px;
+
+      text-align: center;
+
+      border-inline-start:
+        1px solid var(--border);
+    }
+
+
+    .stat:last-child {
+
+      border-inline-start: 0;
+    }
+
+
+    .stat-number {
+
+      font-family:
+        "Playfair Display",
+        serif;
+
+      font-size: 48px;
+
+      color: var(--olive);
+
+      display: block;
+    }
+
+
+    .stat-label {
+
+      font-size: 10px;
+
+      color: var(--muted);
+    }
+
+
+    /* =====================================================
+       SKILLS
+    ===================================================== */
+
+    .skills-grid {
+
+      display: grid;
+
+      grid-template-columns:
+        repeat(3, 1fr);
+
+      gap: 18px;
+    }
+
+
+    .skill-card {
+
+      padding: 30px;
+
+      border:
+        1px solid var(--border);
+
+      border-radius:
+        var(--radius);
+
+      background: var(--paper);
+
+      transition:
+        var(--transition);
+    }
+
+
+    .skill-card:hover {
+
+      transform:
+        translateY(-8px);
+
+      border-color:
+        rgba(185,151,91,.4);
+
+      box-shadow:
+        var(--shadow);
+    }
+
+
+    .skill-icon {
+
+      width: 50px;
+      height: 50px;
+
+      display: grid;
+      place-items: center;
+
+      border-radius: 15px;
+
+      background: var(--beige);
+
+      color: var(--olive);
+
+      margin-bottom: 25px;
+    }
+
+
+    .skill-card h3 {
+
+      font-size: 15px;
+
+      margin-bottom: 8px;
+    }
+
+
+    .skill-card p {
+
+      font-size: 10px;
+
+      color: var(--muted);
+
+      line-height: 1.9;
+    }
+
+
+    /* =====================================================
+       PROJECTS
+    ===================================================== */
+
+    .projects {
+
+      background: var(--olive);
+
+      color: var(--beige);
+    }
+
+
+    .projects .section-description {
+
+      color:
+        rgba(233,223,205,.65);
+    }
+
+
+    .projects-grid {
+
+      display: grid;
+
+      grid-template-columns:
+        repeat(2, 1fr);
+
+      gap: 22px;
+    }
+
+
+    .project {
+
+      position: relative;
+
+      min-height: 430px;
+
+      border-radius:
+        var(--radius);
+
+      overflow: hidden;
+
+      background: #18251d;
+
+      border:
+        1px solid
+        rgba(255,255,255,.08);
+
+      transition:
+        var(--transition);
+    }
+
+
+    .project:hover {
+
+      transform:
+        translateY(-8px);
+    }
+
+
+    .project:nth-child(1) {
+
+      grid-column:
+        span 2;
+
+      min-height: 500px;
+    }
+
+
+    .project-bg {
+
+      position: absolute;
+
+      inset: 0;
+
+      background:
+        linear-gradient(
+          135deg,
+          #506752,
+          #18251d
+        );
+    }
+
+
+    .project:nth-child(2)
+    .project-bg {
+
+      background:
+        linear-gradient(
+          135deg,
+          #9a8d73,
+          #252b23
+        );
+    }
+
+
+    .project:nth-child(3)
+    .project-bg {
+
+      background:
+        linear-gradient(
+          135deg,
+          #526153,
+          #202820
+        );
+    }
+
+
+    .project::after {
+
+      content: "";
+
+      position: absolute;
+
+      inset: 0;
+
+      background:
+        linear-gradient(
+          to top,
+          rgba(0,0,0,.85),
+          transparent 65%
+        );
+    }
+
+
+    .project-number {
+
+      position: absolute;
+
+      top: 25px;
+
+      inset-inline-start: 25px;
+
+      z-index: 2;
+
+      font-family:
+        "Playfair Display",
+        serif;
+
+      font-size: 18px;
+
+      opacity: .6;
+    }
+
+
+    .project-content {
+
+      position: absolute;
+
+      right: 30px;
+      left: 30px;
+
+      bottom: 30px;
+
+      z-index: 3;
+    }
+
+
+    .project-category {
+
+      color: var(--gold);
+
+      font-size: 9px;
+
+      letter-spacing: 1px;
+    }
+
+
+    .project h3 {
+
+      font-family:
+        "Playfair Display",
+        serif;
+
+      font-size: 35px;
+
+      margin: 8px 0;
+    }
+
+
+    .project p {
+
+      color:
+        rgba(255,255,255,.65);
+
+      font-size: 10px;
+
+      max-width: 550px;
+    }
+
+
+    .project-link {
+
+      position: absolute;
+
+      inset-inline-start: 30px;
+
+      bottom: 30px;
+
+      z-index: 5;
+
+      width: 48px;
+      height: 48px;
+
+      border-radius: 50%;
+
+      background: var(--beige);
+
+      color: var(--olive);
+
+      display: grid;
+
+      place-items: center;
+
+      transition:
+        var(--transition);
+    }
+
+
+    .project:hover
+    .project-link {
+
+      transform:
+        rotate(-45deg);
+    }
+
+
+    /* =====================================================
+       PROCESS
+    ===================================================== */
+
+    .process-grid {
+
+      display: grid;
+
+      grid-template-columns:
+        repeat(4, 1fr);
+
+      gap: 20px;
+    }
+
+
+    .process-card {
+
+      position: relative;
+
+      padding: 30px;
+
+      min-height: 250px;
+
+      border-top:
+        1px solid var(--border);
+    }
+
+
+    .process-number {
+
+      font-family:
+        "Playfair Display",
+        serif;
+
+      font-size: 45px;
+
+      color: var(--gold);
+
+      opacity: .7;
+    }
+
+
+    .process-card h3 {
+
+      margin:
+        20px 0 10px;
+
+      font-size: 16px;
+    }
+
+
+    .process-card p {
+
+      color: var(--muted);
+
+      font-size: 10px;
+    }
+
+
+    /* =====================================================
+       SERVICES
+    ===================================================== */
+
+    .services {
+
+      background: var(--beige);
+    }
+
+
+    .service-list {
+
+      border-top:
+        1px solid var(--border);
+    }
+
+
+    .service {
+
+      display: grid;
+
+      grid-template-columns:
+        80px 1fr auto;
+
+      align-items: center;
+
+      gap: 30px;
+
+      padding:
+        27px 0;
+
+      border-bottom:
+        1px solid var(--border);
+
+      transition:
+        var(--transition);
+    }
+
+
+    .service:hover {
+
+      padding-inline:
+        15px;
+    }
+
+
+    .service-num {
+
+      font-family:
+        "Playfair Display",
+        serif;
+
+      color: var(--gold);
+    }
+
+
+    .service h3 {
+
+      font-family:
+        "Playfair Display",
+        serif;
+
+      font-size: 27px;
+    }
+
+
+    .service p {
+
+      color: var(--muted);
+
+      font-size: 9px;
+    }
+
+
+    /* =====================================================
+       CONTACT
+    ===================================================== */
+
+    .contact {
+
+      background: var(--paper);
+    }
+
+
+    .contact-box {
+
+      background: var(--olive);
+
+      color: var(--beige);
+
+      border-radius: 35px;
+
+      padding:
+        clamp(35px, 7vw, 80px);
+
+      display: grid;
+
+      grid-template-columns:
+        1fr auto;
+
+      align-items: center;
+
+      gap: 50px;
+
+      overflow: hidden;
+
+      position: relative;
+    }
+
+
+   .contact-box::before {
+  content: "";
+
+  position: absolute;
+
+  width: 400px;
+  height: 400px;
+
+  border: 1px solid rgba(255,255,255,.08);
+  border-radius: 50%;
+
+  inset-inline-start: -150px;
+  bottom: -220px;
+
+  z-index: 0;
+
+  pointer-events: none;
+}
+
+.contact-box > div,
+.contact-box > a {
+  position: relative;
+  z-index: 2;
+}
+
+
+    .contact-box h2 {
+
+      font-family:
+        "Playfair Display",
+        serif;
+
+      font-size:
+        clamp(40px, 6vw, 75px);
+
+      line-height: 1;
+
+      margin-bottom: 20px;
+    }
+
+
+    .contact-box p {
+
+      color:
+        rgba(233,223,205,.65);
+
+      font-size: 10px;
+
+      max-width: 500px;
+    }
+
+
+    .contact-box .btn {
+
+      background: var(--beige);
+
+      color: var(--olive);
+
+      position: relative;
+
+      z-index: 2;
+    }
+
+
+  
+
+
+    .social:hover {
+
+      background: var(--beige);
+
+      color: var(--olive);
+
+      transform:
+        translateY(-4px);
+    }
+/* =========================
+   SOCIAL ICONS
+========================= */
+
+.socials {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  margin-top: 25px;
+}
+
+.social {
+  width: 58px;
+  height: 58px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  border: 1px solid rgba(255,255,255,.18);
+  border-radius: 50%;
+
+  background: rgba(255,255,255,.04);
+  color: var(--beige);
+
+  font-size: 25px;
+
+  text-decoration: none;
+
+  cursor: pointer;
+  pointer-events: auto;
+
+  transition:
+    transform .3s ease,
+    background .3s ease,
+    color .3s ease,
+    border-color .3s ease,
+    box-shadow .3s ease;
+}
+
+.social i {
+  display: block;
+
+  font-size: 25px;
+
+  color: inherit;
+
+  pointer-events: none;
+
+  transition:
+    color .3s ease,
+    transform .3s ease;
+}
+
+.social:hover {
+  background: var(--beige);
+  color: var(--olive);
+
+  border-color: var(--beige);
+
+  transform: translateY(-6px) scale(1.08);
+
+  box-shadow:
+    0 12px 30px rgba(0,0,0,.18);
+}
+
+.social:hover i {
+  color: var(--olive);
+  transform: scale(1.08);
+}
+
+    /* =====================================================
+       FOOTER
+    ===================================================== */
+
+    footer {
+
+      background: var(--olive);
+
+      color: var(--beige);
+
+      padding:
+        30px 7%;
+    }
+
+
+    .footer-inner {
+
+      max-width: 1250px;
+
+      margin: auto;
+
+      display: flex;
+
+      align-items: center;
+
+      justify-content: space-between;
+
+      gap: 20px;
+    }
+
+
+    .footer-brand {
+
+      font-family:
+        "Playfair Display",
+        serif;
+
+      font-size: 20px;
+    }
+
+
+    .copyright {
+
+      font-size: 8px;
+
+      opacity: .5;
+    }
+
+
+    /* =====================================================
+       REVEAL
+    ===================================================== */
+
+    .reveal {
+
+      opacity: 0;
+
+      transform:
+        translateY(35px);
+
+      transition:
+        opacity .8s ease,
+        transform .8s ease;
+    }
+
+
+    .reveal.active {
+
+      opacity: 1;
+
+      transform:
+        translateY(0);
+    }
+
+
+    /* =====================================================
+       RESPONSIVE
+    ===================================================== */
+
+    @media (max-width: 950px) {
+
+      .nav-links {
+
+        display: none;
+
+        position: absolute;
+
+        top: 78px;
+
+        right: 0;
+        left: 0;
+
+        padding: 25px;
+
+        border-radius: 25px;
+
+        background: var(--paper);
+
+        border:
+          1px solid var(--border);
+
+        flex-direction: column;
+
+        text-align: center;
+
+        box-shadow:
+          var(--shadow);
+      }
+
+
+      .nav-links.open {
+
+        display: flex;
+      }
+
+
+      .menu-btn {
+
+        display: grid;
+      }
+
+
+      .hero-grid,
+      .about-grid {
+
+        grid-template-columns: 1fr;
+      }
+
+
+      .hero {
+
+        padding-top: 140px;
+      }
+
+
+      .hero-content {
+
+        text-align: center;
+      }
+
+
+      .eyebrow {
+
+        justify-content: center;
+      }
+
+
+      .hero-description {
+
+        margin-inline:
+          auto;
+      }
+
+
+      .hero-buttons {
+
+        justify-content: center;
+      }
+
+
+      .hero-visual {
+
+        min-height: 420px;
+      }
+
+
+      .stats {
+
+        grid-template-columns:
+          repeat(2, 1fr);
+      }
+
+
+      .stat {
+
+        border-bottom:
+          1px solid var(--border);
+      }
+
+
+      .skills-grid {
+
+        grid-template-columns:
+          repeat(2, 1fr);
+      }
+
+
+      .process-grid {
+
+        grid-template-columns:
+          repeat(2, 1fr);
+      }
+
+
+      .contact-box {
+
+        grid-template-columns:
+          1fr;
+      }
+
+    }
+
+
+    @media (max-width: 650px) {
+
+      header {
+
+        padding:
+          12px 4%;
+      }
+
+
+      .navbar {
+
+        height: 60px;
+      }
+
+
+      .brand {
+
+        font-size: 15px;
+      }
+
+
+      .brand-mark {
+
+        width: 35px;
+        height: 35px;
+      }
+
+
+      section {
+
+        padding:
+          80px 5%;
+      }
+
+
+      .hero {
+
+        padding:
+          130px 5% 60px;
+      }
+
+
+      .hero h1 {
+
+        font-size: 55px;
+
+        letter-spacing: -2px;
+      }
+
+
+      .hero-visual {
+
+        min-height: 350px;
+      }
+
+
+      .visual-circle {
+
+        width: 280px;
+        height: 280px;
+      }
+
+
+      .visual-monogram {
+
+        font-size: 85px;
+      }
+
+
+      .orbit {
+
+        width: 330px;
+        height: 330px;
+      }
+
+
+      .card-one {
+
+        top: 20px;
+
+        inset-inline-end: 0;
+      }
+
+
+      .card-two {
+
+        bottom: 20px;
+
+        inset-inline-start: 0;
+      }
+
+
+      .about-visual {
+
+        min-height: 350px;
+      }
+
+
+      .about-letter {
+
+        font-size: 190px;
+      }
+
+
+      .stats {
+
+        grid-template-columns:
+          1fr 1fr;
+      }
+
+
+      .stat {
+
+        padding:
+          25px 10px;
+      }
+
+
+      .stat-number {
+
+        font-size: 35px;
+      }
+
+
+      .skills-grid {
+
+        grid-template-columns: 1fr;
+      }
+
+
+      .projects-grid {
+
+        grid-template-columns: 1fr;
+      }
+
+
+      .project:nth-child(1) {
+
+        grid-column:
+          span 1;
+      }
+
+
+      .project,
+      .project:nth-child(1) {
+
+        min-height: 390px;
+      }
+
+
+      .project h3 {
+
+        font-size: 27px;
+      }
+
+
+      .process-grid {
+
+        grid-template-columns: 1fr;
+      }
+
+
+      .service {
+
+        grid-template-columns:
+          40px 1fr;
+      }
+
+
+      .service
+      .material-symbols-outlined {
+
+        display: none;
+      }
+
+
+      .service h3 {
+
+        font-size: 21px;
+      }
+
+
+      .contact-box {
+
+        border-radius: 25px;
+      }
+
+
+      .footer-inner {
+
+        flex-direction: column;
+
+        text-align: center;
+      }
+
+    }
+.loader-logo {
+    width: 80px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+.loader-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+.brand-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.brand-mark img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.visual-monogram {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 50%;
+}
+
+.visual-monogram img {
+  width: 80%;
+  height: 80%;
+  object-fit: cover;
+  display: block;
+  flex-shrink: 0;
+  border-radius: 50%;
+}
+.about-visual {
+  position: relative;
+  width: 100%;
+}
+
+.about-letter {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 400px;
+  overflow: hidden;
+  border-radius: 24px;
+}
+
+.about-letter > img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* اللوجو الصغير */
+.about-tag {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  width: 70px;
+  height: 70px;
+  padding: 5px;
+  background: #fff;
+  border-radius: 50%;
+  overflow: hidden;
+  z-index: 2;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.18);
+}
+
+.about-tag img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+  border-radius: 50%;
+}
+/* =========================
+   PROJECT CARDS
+========================= */
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  align-items: stretch;
+}
+
+.project {
+  position: relative;
+  display: block;
+
+  width: 100%;
+  height: 420px;
+  min-height: 420px;
+
+  overflow: hidden;
+  border-radius: 24px;
+
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+
+  isolation: isolate;
+
+  transition:
+    transform 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+
+/* =========================
+   IMAGE CONTAINER
+========================= */
+
+.project-bg,
+.project-slideshow {
+  position: absolute;
+
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+
+  width: 100%;
+  height: 100%;
+
+  overflow: hidden;
+
+  z-index: 0;
+}
+
+
+/* =========================
+   STATIC IMAGES
+   اكتشف مصر + التغيرات المناخية
+========================= */
+
+.project-bg img {
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 100%;
+
+  max-width: none;
+  max-height: none;
+
+  object-fit: cover;
+  object-position: center;
+
+  display: block;
+
+  transform: scale(1);
+
+  transition: transform 0.6s ease;
+}
+
+
+/* =========================
+   CANVA SLIDESHOW
+========================= */
+
+.project-slideshow img {
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 100%;
+
+  max-width: none;
+  max-height: none;
+
+  object-fit: cover;
+  object-position: center;
+
+  display: block;
+
+  opacity: 0;
+
+  animation: projectSlide 16s infinite;
+
+  transform: scale(1.03);
+
+  transition: transform 0.6s ease;
+}
+
+
+/* الصورة الأولى */
+
+.project-slideshow img:nth-child(1) {
+  opacity: 1;
+  animation-delay: 0s;
+}
+
+
+/* الصورة الثانية */
+
+.project-slideshow img:nth-child(2) {
+  animation-delay: 4s;
+}
+
+
+/* الصورة الثالثة */
+
+.project-slideshow img:nth-child(3) {
+  animation-delay: 8s;
+}
+
+
+/* الصورة الرابعة */
+
+.project-slideshow img:nth-child(4) {
+  animation-delay: 12s;
+}
+
+
+/* =========================
+   SLIDESHOW ANIMATION
+========================= */
+
+@keyframes projectSlide {
+
+  0% {
+    opacity: 0;
+    transform: scale(1.03);
+  }
+
+  5% {
+    opacity: 1;
+  }
+
+  25% {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  30% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 0;
+  }
+
+}
+
+
+/* =========================
+   DARK OVERLAY
+========================= */
+
+.project::after {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+
+  width: 100%;
+  height: 100%;
+
+  z-index: 1;
+
+  background:
+    linear-gradient(
+      to top,
+      rgba(0, 0, 0, 0.88) 0%,
+      rgba(0, 0, 0, 0.48) 45%,
+      rgba(0, 0, 0, 0.08) 100%
+    );
+
+  pointer-events: none;
+}
+
+
+/* =========================
+   PROJECT NUMBER
+========================= */
+
+.project-number {
+  position: absolute;
+
+  z-index: 3;
+
+  top: 25px;
+  right: 25px;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  color: rgba(255,255,255,0.8);
+}
+
+
+/* =========================
+   PROJECT CONTENT
+========================= */
+
+.project-content {
+  position: absolute;
+
+  z-index: 3;
+
+  left: 30px;
+  right: 30px;
+  bottom: 30px;
+}
+
+
+/* =========================
+   CATEGORY
+========================= */
+
+.project-category {
+  display: inline-block;
+
+  margin-bottom: 12px;
+
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  font-weight: 600;
+
+  color: rgba(255,255,255,0.75);
+}
+
+
+/* =========================
+   TITLE
+========================= */
+
+.project h3 {
+  margin: 0 0 10px;
+
+  font-size: 30px;
+  font-weight: 700;
+
+  color: #fff;
+}
+
+
+/* =========================
+   DESCRIPTION
+========================= */
+
+.project p {
+  margin: 0;
+
+  max-width: 500px;
+
+  font-size: 14px;
+  line-height: 1.8;
+
+  color: rgba(255,255,255,0.8);
+}
+
+
+/* =========================
+   HOVER
+========================= */
+
+.project:hover {
+  transform: translateY(-6px);
+}
+
+.project:hover .project-bg img {
+  transform: scale(1.05);
+}
+
+.project:hover .project-slideshow img {
+  transform: scale(1.05);
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 900px) {
+
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .project {
+    width: 100%;
+    height: 360px;
+    min-height: 360px;
+
+    border-radius: 20px;
+  }
+
+  .project-content {
+    left: 22px;
+    right: 22px;
+    bottom: 22px;
+  }
+
+  .project h3 {
+    font-size: 25px;
+  }
+
+  .project p {
+    font-size: 13px;
+  }
+
+}
+/* =========================
+   FORCE ALL PROJECTS SAME SIZE
+========================= */
+
+.projects-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  grid-auto-rows: 420px !important;
+  gap: 24px !important;
+  align-items: stretch !important;
+}
+
+.projects-grid .project {
+  width: 100% !important;
+  height: 420px !important;
+  min-height: 420px !important;
+  max-height: 420px !important;
+
+  grid-column: auto !important;
+  grid-row: auto !important;
+
+  margin: 0 !important;
+}
+
+
+/* موبايل */
+
+@media (max-width: 900px) {
+
+  .projects-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    grid-auto-rows: 420px !important;
+  }
+
+}
+
+@media (max-width: 600px) {
+
+  .projects-grid {
+    grid-template-columns: 1fr !important;
+    grid-auto-rows: 360px !important;
+  }
+
+  .projects-grid .project {
+    height: 360px !important;
+    min-height: 360px !important;
+    max-height: 360px !important;
+  }
+
+}
+/* =========================
+   IMAGES DIRECTLY INSIDE CARD
+========================= */
+
+.project > img {
+  position: absolute;
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+
+  max-width: 100%;
+  max-height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+
+  display: block;
+
+  z-index: 0;
+
+  transition: transform 0.6s ease;
+}
+
+
+/* =========================
+   CANVA SLIDESHOW
+========================= */
+
+.project-slideshow {
+  position: absolute;
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+
+  overflow: hidden;
+
+  z-index: 0;
+}
+
+.project-slideshow img {
+  position: absolute;
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+
+  max-width: 100%;
+  max-height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+
+  display: block;
+
+  opacity: 0;
+
+  animation: projectSlide 16s infinite;
+}
+
+
+/* Hover للصورتين الثابتتين */
+
+.project:hover > img {
+  transform: scale(1.04);
+}
+/* =====================================================
+   FINAL TYPOGRAPHY & COLOR POLISH
+===================================================== */
+
+
+/* =========================
+   GLOBAL TEXT
+========================= */
+
+body {
+  font-size: 15px;
+  color: var(--text);
+}
+
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.nav-links {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.language-btn {
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.brand {
+  font-size: 19px;
+}
+
+
+/* =========================
+   EYEBROW
+========================= */
+
+.eyebrow {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.hero-description {
+  font-size: 16px;
+  line-height: 2;
+  color: var(--muted);
+}
+
+.hero h1 {
+  font-weight: 700;
+}
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+.btn {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+
+/* =========================
+   FLOATING CARDS
+========================= */
+
+.floating-card {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.card-number {
+  font-size: 30px;
+}
+
+
+/* =========================
+   SECTION DESCRIPTION
+========================= */
+
+.section-description {
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+
+/* =========================
+   ABOUT
+========================= */
+
+.about-text h3 {
+  font-size: 27px;
+  line-height: 1.7;
+}
+
+.about-text p {
+  font-size: 15px;
+  line-height: 2;
+}
+
+
+/* =========================
+   STATS
+========================= */
+
+.stat-label {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+
+/* =========================
+   SKILLS
+========================= */
+
+.skill-card h3 {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.skill-card p {
+  font-size: 13px;
+  line-height: 2;
+}
+
+
+/* =========================
+   PROJECTS
+========================= */
+
+.project-category {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+}
+
+.project h3 {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.project p {
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+
+/* =========================
+   PROCESS
+========================= */
+
+.process-card h3 {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.process-card p {
+  font-size: 13px;
+  line-height: 2;
+}
+
+
+/* =========================
+   SERVICES
+========================= */
+
+.service h3 {
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.service p {
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.service-num {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact-box p {
+  font-size: 13px;
+  line-height: 2;
+}
+
+.social {
+  width: 58px;
+  height: 58px;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer-brand {
+  font-size: 21px;
+}
+
+.copyright {
+  font-size: 11px;
+  opacity: .65;
+}
+
+
+/* =====================================================
+   LIGHT MODE COLOR REFINEMENT
+===================================================== */
+
+body:not(.dark) .about,
+body:not(.dark) .services {
+  background:
+    linear-gradient(
+      135deg,
+      #eee6d7 0%,
+      #e7ddca 100%
+    );
+}
+
+body:not(.dark) .skill-card {
+  background: rgba(255,253,248,.88);
+}
+
+body:not(.dark) .stat-number,
+body:not(.dark) .signature {
+  color: var(--olive);
+}
+
+
+/* =====================================================
+   DARK MODE COLOR REFINEMENT
+===================================================== */
+
+body.dark .about,
+body.dark .services {
+  background:
+    linear-gradient(
+      135deg,
+      #182119 0%,
+      #121912 100%
+    );
+}
+
+body.dark .skill-card {
+  background:
+    linear-gradient(
+      145deg,
+      #1a231b,
+      #141b15
+    );
+
+  border-color:
+    rgba(255,255,255,.10);
+}
+
+body.dark .skill-icon {
+  background: #263329;
+  color: var(--gold-light);
+}
+
+body.dark .section-title span {
+  color: var(--gold-light);
+}
+
+body.dark .eyebrow {
+  color: var(--gold-light);
+}
+
+body.dark .stat-number {
+  color: var(--gold-light);
+}
+
+body.dark .service-num {
+  color: var(--gold-light);
+}
+
+body.dark .service h3 {
+  color: #f5f0e5;
+}
+
+body.dark .service p,
+body.dark .process-card p,
+body.dark .skill-card p,
+body.dark .about-text p,
+body.dark .section-description {
+  color: #b7beb5;
+}
+
+
+/* =====================================================
+   DARK PROJECT SECTION
+===================================================== */
+
+body.dark .projects {
+  background:
+    linear-gradient(
+      135deg,
+      #18231b,
+      #0f1510
+    );
+}
+
+body.dark .project {
+  border-color:
+    rgba(255,255,255,.10);
+
+  box-shadow:
+    0 20px 55px rgba(0,0,0,.20);
+}
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+body.dark .navbar {
+  background:
+    rgba(21,28,22,.82);
+
+  border-color:
+    rgba(255,255,255,.12);
+
+  box-shadow:
+    0 12px 40px rgba(0,0,0,.25);
+}
+
+
+/* =====================================================
+   BUTTONS
+===================================================== */
+
+body.dark .btn-primary {
+  background: #d7ccb5;
+  color: #182019;
+
+  box-shadow:
+    0 12px 35px rgba(0,0,0,.28);
+}
+
+body.dark .btn-outline {
+  border-color:
+    rgba(255,255,255,.16);
+
+  color: #f3eee5;
+}
+
+body.dark .btn-outline:hover {
+  border-color: var(--gold-light);
+  color: var(--gold-light);
+}
+
+
+/* =====================================================
+   MOBILE TYPOGRAPHY
+===================================================== */
+
+@media (max-width: 650px) {
+
+  body {
+    font-size: 14px;
+  }
+
+  .nav-links {
+    font-size: 15px;
+  }
+
+  .eyebrow {
+    font-size: 11px;
+  }
+
+  .hero-description {
+    font-size: 14px;
+    line-height: 1.9;
+  }
+
+  .btn {
+    font-size: 13px;
+  }
+
+  .section-description {
+    font-size: 13px;
+  }
+
+  .about-text h3 {
+    font-size: 22px;
+  }
+
+  .about-text p {
+    font-size: 14px;
+  }
+
+  .skill-card h3 {
+    font-size: 17px;
+  }
+
+  .skill-card p {
+    font-size: 13px;
+  }
+
+  .process-card h3 {
+    font-size: 17px;
+  }
+
+  .process-card p {
+    font-size: 13px;
+  }
+
+  .service h3 {
+    font-size: 21px;
+  }
+
+  .service p {
+    font-size: 12px;
+  }
+
+  .project h3 {
+    font-size: 25px;
+  }
+
+  .project p {
+    font-size: 13px;
+  }
+
+  .copyright {
+    font-size: 10px;
+  }
+}
+  </style>
+
+</head>
+
+
+<body>
+
+
+  <!-- ===================================================
+       LOADER
+  =================================================== -->
+
+  <div id="loader">
+
+    <div class="loader-content">
+
+     <div class="loader-logo">
+    <img src="logo.png" alt="EM">
+</div>
+
+      <div class="loader-name">
+        ELSAYD ELMAGHRABY
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- ===================================================
+       HEADER
+  =================================================== -->
+
+  <header>
+
+    <nav class="navbar">
+
+
+      <a
+        href="#home"
+        class="brand">
+
+        <span class="brand-mark">
+  <img src="logo.png" alt="EM">
+</span>
+
+        Elsayd
+
+      </a>
+
+
+      <div
+        class="nav-links"
+        id="navLinks">
+
+
+        <a
+          href="#home"
+          data-i18n="nav.home">
+          الرئيسية
+        </a>
+
+
+        <a
+          href="#about"
+          data-i18n="nav.about">
+          عني
+        </a>
+
+
+        <a
+          href="#skills"
+          data-i18n="nav.skills">
+          المهارات
+        </a>
+
+
+        <a
+          href="#projects"
+          data-i18n="nav.projects">
+          المشاريع
+        </a>
+
+
+        <a
+          href="#services"
+          data-i18n="nav.services">
+          الخدمات
+        </a>
+
+
+        <a
+          href="#contact"
+          data-i18n="nav.contact">
+          تواصل
+        </a>
+
+
+      </div>
+
+
+      <div class="nav-actions">
+
+
+        <button
+          class="icon-btn language-btn"
+          id="languageBtn"
+          aria-label="Change language">
+
+          EN
+
+        </button>
+
+
+        <button
+          class="icon-btn"
+          id="themeBtn"
+          aria-label="Toggle theme">
+
+          <span
+            class="material-symbols-outlined">
+            dark_mode
+          </span>
+
+        </button>
+
+
+        <button
+          class="icon-btn menu-btn"
+          id="menuBtn"
+          aria-label="Menu">
+
+          <span
+            class="material-symbols-outlined">
+            menu
+          </span>
+
+        </button>
+
+
+      </div>
+
+    </nav>
+
+  </header>
+
+
+  <!-- ===================================================
+       MAIN
+  =================================================== -->
+
+  <main>
+
+
+    <!-- HERO -->
+
+    <section
+      class="hero"
+      id="home">
+
+
+      <div class="hero-grid">
+
+
+        <div
+          class="hero-content reveal">
+
+
+          <div
+            class="eyebrow"
+            data-i18n="hero.eyebrow">
+
+            مصمم ومطور رقمي
+
+          </div>
+
+
+          <h1>
+
+            <span
+              data-i18n="hero.firstName">
+              السيد
+            </span>
+
+            <span
+              data-i18n="hero.lastName">
+              المغربي
+            </span>
+
+          </h1>
+
+
+          <p
+            class="hero-description"
+            data-i18n="hero.description">
+
+            أصنع تجارب رقمية تجمع بين التصميم الراقي،
+            التفاصيل الذكية والأداء السريع — من الفكرة
+            الأولى وحتى المنتج النهائي.
+
+          </p>
+
+
+          <div class="hero-buttons">
+
+
+            <a
+              href="#projects"
+              class="btn btn-primary">
+
+              <span
+                data-i18n="hero.exploreBtn">
+                استكشف أعمالي
+              </span>
+
+              <span
+                class="material-symbols-outlined">
+                arrow_back
+              </span>
+
+            </a>
+
+
+            <a
+              href="#contact"
+              class="btn btn-outline"
+              data-i18n="hero.contactBtn">
+
+              تواصل معي
+
+            </a>
+
+
+          </div>
+
+
+        </div>
+
+
+        <div
+          class="hero-visual reveal">
+
+
+          <div class="orbit"></div>
+
+
+          <div class="visual-circle">
+
+           <div class="visual-monogram">
+  <img src="logo.png" alt="EM">
+</div>
+
+          </div>
+
+
+          <div class="floating-card card-one">
+
+            <span class="card-number">
+              01
+            </span>
+
+            <span data-i18n="hero.creativeMind">
+              عقل إبداعي
+            </span>
+
+          </div>
+
+
+          <div class="floating-card card-two">
+
+            <span class="card-number">
+              24/7
+            </span>
+
+            <span data-i18n="hero.buildingIdeas">
+              أبني الأفكار
+            </span>
+
+          </div>
+
+
+        </div>
+
+
+      </div>
+
+    </section>
+
+
+    <!-- ABOUT -->
+
+    <section
+      class="about"
+      id="about">
+
+
+      <div class="section-container">
+
+
+        <div
+          class="section-heading reveal">
+
+
+          <div>
+
+            <div
+              class="eyebrow"
+              data-i18n="about.eyebrow">
+              عني
+            </div>
+
+
+            <h2
+              class="section-title">
+
+              <span data-i18n="about.titlePart1">
+                خلف كل
+              </span>
+
+              <span data-i18n="about.titlePart2">
+                فكرة
+              </span>
+
+            </h2>
+
+          </div>
+
+
+          <p
+            class="section-description"
+            data-i18n="about.intro">
+
+            لا أتعامل مع التصميم والبرمجة كأدوات منفصلة،
+            بل كطريقة واحدة لصناعة تجربة متكاملة.
+
+          </p>
+
+
+        </div>
+
+
+        <div class="about-grid">
+
+
+     <div class="about-visual reveal">
+
+  <div class="about-letter">
+    <img src="EM.jpg" alt="Elsayd">
+    
+    <div class="about-tag">
+      <img src="logo.png" alt="Elsayd Logo">
+    </div>
+  </div>
+
+</div>
+
+
+          <div
+            class="about-text reveal">
+
+
+            <h3
+              data-i18n="about.heading">
+
+              أهلاً، أنا السيد المغربي.
+              أحب تحويل الأفكار البسيطة إلى تجارب
+              رقمية لها شخصية.
+
+            </h3>
+
+
+            <p
+              data-i18n="about.paragraph1">
+
+              أعمل على تصميم وتطوير المواقع والواجهات
+              الرقمية مع اهتمام كبير بالتفاصيل، سهولة
+              الاستخدام وسرعة الأداء.
+
+            </p>
+
+
+            <p
+              data-i18n="about.paragraph2">
+
+              بالنسبة لي، الموقع الجيد ليس مجرد كود يعمل،
+              بل تجربة يشعر المستخدم أنها مصممة خصيصاً له.
+
+            </p>
+
+
+            <div class="signature">
+              Elsayd.
+            </div>
+
+
+          </div>
+
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- STATS -->
+
+    <section>
+
+
+      <div class="section-container">
+
+
+        <div class="stats reveal">
+
+
+          <div class="stat">
+
+            <span
+              class="stat-number"
+              data-target="2">
+              0
+            </span>
+
+            <span
+              class="stat-label"
+              data-i18n="stats.projects">
+              مشروع
+            </span>
+
+          </div>
+
+
+          <div class="stat">
+
+            <span
+              class="stat-number"
+              data-target="8">
+              0
+            </span>
+
+            <span
+              class="stat-label"
+              data-i18n="stats.technologies">
+              تقنية
+            </span>
+
+          </div>
+
+
+          <div class="stat">
+
+            <span
+              class="stat-number"
+              data-target="100">
+              0
+            </span>
+
+            <span
+              class="stat-label"
+              data-i18n="stats.details">
+              % اهتمام بالتفاصيل
+            </span>
+
+          </div>
+
+
+          <div class="stat">
+
+            <span
+              class="stat-number"
+              data-target="24">
+              0
+            </span>
+
+            <span
+              class="stat-label"
+              data-i18n="stats.creativity">
+              ساعة إبداع
+            </span>
+
+          </div>
+
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- SKILLS -->
+
+    <section
+      id="skills">
+
+
+      <div class="section-container">
+
+
+        <div
+          class="section-heading reveal">
+
+
+          <div>
+
+            <div
+              class="eyebrow"
+              data-i18n="skills.eyebrow">
+              مهاراتي
+            </div>
+
+
+            <h2 class="section-title">
+
+              <span data-i18n="skills.titlePart1">
+                الأدوات التي
+              </span>
+
+              <span data-i18n="skills.titlePart2">
+                أستخدمها
+              </span>
+
+            </h2>
+
+          </div>
+
+
+        </div>
+
+
+        <div class="skills-grid">
+
+
+          <article
+            class="skill-card reveal">
+
+            <div class="skill-icon">
+
+              <span
+                class="material-symbols-outlined">
+                code
+              </span>
+
+            </div>
+
+            <h3>
+              HTML / CSS
+            </h3>
+
+            <p
+              data-i18n="skills.html">
+
+              بناء واجهات نظيفة، متجاوبة وسريعة
+              مع اهتمام بالتفاصيل البصرية.
+
+            </p>
+
+          </article>
+
+
+          <article
+            class="skill-card reveal">
+
+            <div class="skill-icon">
+
+              <span
+                class="material-symbols-outlined">
+                javascript
+              </span>
+
+            </div>
+
+            <h3>
+              JavaScript
+            </h3>
+
+            <p
+              data-i18n="skills.javascript">
+
+              إضافة التفاعل والحركة والمنطق الذكي
+              للتطبيقات والمواقع.
+
+            </p>
+
+          </article>
+
+
+          <article
+            class="skill-card reveal">
+
+            <div class="skill-icon">
+
+              <span
+                class="material-symbols-outlined">
+                phone_android
+              </span>
+
+            </div>
+
+            <h3>
+              Android
+            </h3>
+
+            <p
+              data-i18n="skills.android">
+
+              تطوير تطبيقات Android وتجارب مخصصة
+              للموبايل.
+
+            </p>
+
+          </article>
+
+
+          <article
+            class="skill-card reveal">
+
+            <div class="skill-icon">
+
+              <span
+                class="material-symbols-outlined">
+                psychology
+              </span>
+
+            </div>
+
+            <h3>
+              AI
+            </h3>
+
+            <p
+              data-i18n="skills.ai">
+
+              دمج الذكاء الاصطناعي والأتمتة داخل
+              المشاريع الرقمية.
+
+            </p>
+
+          </article>
+
+
+          <article
+            class="skill-card reveal">
+
+            <div class="skill-icon">
+
+              <span
+                class="material-symbols-outlined">
+                database
+              </span>
+
+            </div>
+
+            <h3>
+              Firebase
+            </h3>
+
+            <p
+              data-i18n="skills.firebase">
+
+              قواعد البيانات، المصادقة، التخزين
+              والخدمات السحابية.
+
+            </p>
+
+          </article>
+
+
+          <article
+            class="skill-card reveal">
+
+            <div class="skill-icon">
+
+              <span
+                class="material-symbols-outlined">
+                design_services
+              </span>
+
+            </div>
+
+            <h3>
+              UI / UX
+            </h3>
+
+            <p
+              data-i18n="skills.uiux">
+
+              تصميم واجهات تركز على المستخدم
+              وتجمع بين الجمال وسهولة الاستخدام.
+
+            </p>
+
+          </article>
+
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- PROJECTS -->
+
+    <section
+      class="projects"
+      id="projects">
+
+
+<div class="projects-grid">
+
+  <!-- Project 01 -->
+  <a
+    href="https://elsayd-egypt.vercel.app/"
+    target="_blank"
+    class="project reveal">
+
+    
+      <img src="egypt1.jpg" alt="اكتشف مصر">
+    
+    
+
+    <div class="project-number">
+      01
+    </div>
+
+    <div class="project-content">
+
+      <span class="project-category">
+        WEB EXPERIENCE
+      </span>
+
+      <h3 data-i18n="project1.title">
+        اكتشف مصر
+      </h3>
+
+      <p data-i18n="project1.description">
+        تجربة رقمية لاستكشاف الأماكن والمعالم
+        السياحية في مصر.
+      </p>
+
+    </div>
+
+  </a>
+
+
+  <!-- Project 02 -->
+  <a
+    href="https://climate-rouge.vercel.app/"
+    target="_blank"
+    class="project reveal">
+
+    
+      <img src="climate1.jpg" alt="التغيرات المناخية">
+  
+    
+
+    <div class="project-number">
+      02
+    </div>
+
+    <div class="project-content">
+
+      <span class="project-category">
+        EDUCATIONAL PROJECT
+      </span>
+
+      <h3 data-i18n="project2.title">
+        التغيرات المناخية
+      </h3>
+
+      <p data-i18n="project2.description">
+        مشروع بصري وتوعوي يشرح تأثير التغيرات
+        المناخية وأهم التحديات البيئية.
+      </p>
+
+    </div>
+
+  </a>
+
+
+  <!-- Project 03 -->
+  <a
+    href="image.html"
+    target="_blank"
+    class="project reveal">
+
+    <div class="project-bg project-slideshow">
+      <img src="logo.png" alt="تصاميم Canva">
+      <img src="canva2.png" alt="تصاميم Canva">
+      <img src="canva3.png" alt="تصاميم Canva">
+      <img src="canva4.png" alt="تصاميم Canva">
+    </div>
+
+    <div class="project-number">
+      03
+    </div>
+
+    <div class="project-content">
+
+      <span class="project-category">
+        CANVA DESIGN
+      </span>
+
+      <h3 data-i18n="project3.title">
+        تصاميم Canva
+      </h3>
+
+      <p data-i18n="project3.description">
+        مجموعة من التصميمات البصرية التي تم
+        تنفيذها باستخدام Canva.
+      </p>
+
+    </div>
+
+  </a>
+
+</div>
+
+    </section>
+
+
+    <!-- PROCESS -->
+
+    <section>
+
+
+      <div class="section-container">
+
+
+        <div
+          class="section-heading reveal">
+
+
+          <div>
+
+            <div
+              class="eyebrow"
+              data-i18n="process.eyebrow">
+              طريقة العمل
+            </div>
+
+
+            <h2 class="section-title">
+
+              <span data-i18n="process.titlePart1">
+                من الفكرة إلى
+              </span>
+
+              <span data-i18n="process.titlePart2">
+                الواقع
+              </span>
+
+            </h2>
+
+          </div>
+
+
+        </div>
+
+
+        <div class="process-grid">
+
+
+          <div
+            class="process-card reveal">
+
+            <span class="process-number">
+              01
+            </span>
+
+            <h3
+              data-i18n="process.step1Title">
+              الفكرة
+            </h3>
+
+            <p
+              data-i18n="process.step1Text">
+
+              أفهم المشكلة والهدف قبل البدء
+              في أي تصميم أو كود.
+
+            </p>
+
+          </div>
+
+
+          <div
+            class="process-card reveal">
+
+            <span class="process-number">
+              02
+            </span>
+
+            <h3
+              data-i18n="process.step2Title">
+              التصميم
+            </h3>
+
+            <p
+              data-i18n="process.step2Text">
+
+              أحول الفكرة إلى تجربة بصرية واضحة
+              ومريحة للمستخدم.
+
+            </p>
+
+          </div>
+
+
+          <div
+            class="process-card reveal">
+
+            <span class="process-number">
+              03
+            </span>
+
+            <h3
+              data-i18n="process.step3Title">
+              التطوير
+            </h3>
+
+            <p
+              data-i18n="process.step3Text">
+
+              أبني المنتج بكود منظم وسريع
+              وقابل للتطوير.
+
+            </p>
+
+          </div>
+
+
+          <div
+            class="process-card reveal">
+
+            <span class="process-number">
+              04
+            </span>
+
+            <h3
+              data-i18n="process.step4Title">
+              الإطلاق
+            </h3>
+
+            <p
+              data-i18n="process.step4Text">
+
+              اختبار، تحسين، ثم إطلاق تجربة
+              جاهزة للاستخدام الحقيقي.
+
+            </p>
+
+          </div>
+
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- SERVICES -->
+
+    <section
+      class="services"
+      id="services">
+
+
+      <div class="section-container">
+
+
+        <div
+          class="section-heading reveal">
+
+
+          <div>
+
+            <div
+              class="eyebrow"
+              data-i18n="services.eyebrow">
+              الخدمات
+            </div>
+
+
+            <h2 class="section-title">
+
+              <span data-i18n="services.titlePart1">
+                ماذا
+              </span>
+
+              <span data-i18n="services.titlePart2">
+                أقدم؟
+              </span>
+
+            </h2>
+
+          </div>
+
+
+        </div>
+
+
+        <div class="service-list">
+
+
+          <div class="service reveal">
+
+            <span class="service-num">
+              01
+            </span>
+
+            <div>
+
+              <h3
+                data-i18n="service1.title">
+                تصميم مواقع
+              </h3>
+
+              <p
+                data-i18n="service1.text">
+
+                مواقع عصرية ومتجاوبة مصممة حول هوية المشروع.
+
+              </p>
+
+            </div>
+
+
+            <span
+              class="material-symbols-outlined">
+              arrow_back
+            </span>
+
+          </div>
+
+
+          <div class="service reveal">
+
+            <span class="service-num">
+              02
+            </span>
+
+            <div>
+
+              <h3
+                data-i18n="service2.title">
+                تطوير الواجهات
+              </h3>
+
+              <p
+                data-i18n="service2.text">
+
+                تحويل التصميم إلى تجربة حقيقية سريعة وتفاعلية.
+
+              </p>
+
+            </div>
+
+
+            <span
+              class="material-symbols-outlined">
+              arrow_back
+            </span>
+
+          </div>
+
+
+          <div class="service reveal">
+
+            <span class="service-num">
+              03
+            </span>
+
+            <div>
+
+              <h3
+                data-i18n="service3.title">
+                حلول رقمية
+              </h3>
+
+              <p
+                data-i18n="service3.text">
+
+                بناء أدوات وأنظمة مخصصة لحل مشاكل حقيقية.
+
+              </p>
+
+            </div>
+
+
+            <span
+              class="material-symbols-outlined">
+              arrow_back
+            </span>
+
+          </div>
+
+
+          <div class="service reveal">
+
+            <span class="service-num">
+              04
+            </span>
+
+            <div>
+
+              <h3
+                data-i18n="service4.title">
+                الذكاء الاصطناعي
+              </h3>
+
+              <p
+                data-i18n="service4.text">
+
+                إضافة قدرات ذكية تجعل المنتجات أكثر فائدة.
+
+              </p>
+
+            </div>
+
+
+            <span
+              class="material-symbols-outlined">
+              arrow_back
+            </span>
+
+          </div>
+
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+
+    <section
+      class="contact"
+      id="contact">
+
+
+      <div class="section-container">
+
+
+        <div
+          class="contact-box reveal">
+
+
+          <div>
+
+
+            <div
+              class="eyebrow"
+              data-i18n="contact.eyebrow">
+              لنعمل معاً
+            </div>
+
+
+            <h2
+              data-i18n="contact.title">
+
+              عندك فكرة؟
+              <br>
+              خلينا نبنيها.
+
+            </h2>
+
+
+            <p
+              data-i18n="contact.description">
+
+              سواء كان لديك مشروع جديد، فكرة تطبيق،
+              موقع أو تجربة رقمية مختلفة — يسعدني
+              تحويلها إلى شيء حقيقي.
+
+            </p>
+
+
+        <div class="socials">
+
+           <a href="https://www.facebook.com/profile.php?id=61575958225637" class="social" aria-label="Facebook">
+    <i class="fa-brands fa-facebook-f"></i>
+  </a>
+
+           <a href="https://www.instagram.com/elsayd_elmaghraby/" class="social" aria-label="Instagram">
+    <i class="fa-brands fa-instagram"></i>
+  </a>
+
+  <a href="https://x.com/Elsayd_Ayman1" class="social" aria-label="X">
+    <i class="fa-brands fa-x-twitter"></i>
+  </a>
+
+  <a href="https://t.me/Elsayd_Elmaghraby" class="social" aria-label="Telegram">
+    <i class="fa-brands fa-telegram"></i>
+  </a>
+
+  <a href="https://wa.me/201220687643" class="social" aria-label="WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <a href="mailto:elsaydaymanelmagraby35@outlook.com" class="social" aria-label="Email">
+    <i class="fa-solid fa-envelope"></i>
+  </a>
+
+  <a href="https://www.linkedin.com/in/elsayd-elmaghraby-35206a41b?utm_source=share_via&utm_content=profile&utm_medium=member_android" class="social" aria-label="LinkedIn">
+    <i class="fa-brands fa-linkedin-in"></i>
+  </a>
+
+  <a href="https://www.threads.com/@elsayd_elmaghraby?xmt=AQG0JuTgIHkOidpc0ZueU2Gaz4N9mow2OyaWD5Lz-1mTQB4" class="social" aria-label="Threads">
+    <i class="fa-brands fa-threads"></i>
+  </a>
+
+  <a href="https://github.com/elsaydelmagraby3-ops" class="social" aria-label="GitHub">
+    <i class="fa-brands fa-github"></i>
+  </a>
+
+</div>
+
+
+          </div>
+
+
+          <a
+            href="mailto:elsaydaymanelmagraby35@outlook.com"
+            class="btn"
+            data-i18n="contact.button">
+
+            ابدأ محادثة
+
+            <span
+              class="material-symbols-outlined">
+              arrow_back
+            </span>
+
+          </a>
+
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+  </main>
+
+
+  <!-- FOOTER -->
+
+  <footer>
+
+
+    <div class="footer-inner">
+
+
+      <div class="footer-brand">
+        Elsayd Elmaghraby
+      </div>
+
+
+      <div
+        class="copyright"
+        data-i18n="footer.copyright">
+
+        © 2026 — Designed & Developed by Elsayd Elmaghraby
+
+      </div>
+
+
+    </div>
+
+
+  </footer>
+
+
+  <!-- ===================================================
+       JAVASCRIPT
+  =================================================== -->
+
+  <script>
+
+
+    /* =====================================================
+       TRANSLATIONS - 📝 أضف نصوصك هنا
+    ===================================================== */
+
+    const translations = {
+
+      // ==================== اللغة العربية ====================
+      ar: {
+
+        // إعدادات الصفحة
+        page: {
+          title: "السيد المغربي — مصمم ومطور رقمي",
+          metaDescription: "السيد المغربي — مصمم ومطور رقمي"
+        },
+
+        // القائمة العلوية
+        nav: {
+          home: "الرئيسية",
+          about: "عني",
+          skills: "المهارات",
+          projects: "المشاريع",
+          services: "الخدمات",
+          contact: "تواصل"
+        },
+
+        // القسم الرئيسي (Hero)
+        hero: {
+          eyebrow: "مصمم ومطور رقمي",
+          firstName: "السيد",
+          lastName: "المغربي",
+          description: "أصنع تجارب رقمية تجمع بين التصميم الراقي، التفاصيل الذكية والأداء السريع — من الفكرة الأولى وحتى المنتج النهائي.",
+          exploreBtn: "استكشف أعمالي",
+          contactBtn: "تواصل معي",
+          creativeMind: "عقل إبداعي",
+          buildingIdeas: "أبني الأفكار"
+        },
+
+        // قسم عني
+        about: {
+          eyebrow: "عني",
+          titlePart1: "خلف كل",
+          titlePart2: "فكرة",
+          intro: "لا أتعامل مع التصميم والبرمجة كأدوات منفصلة، بل كطريقة واحدة لصناعة تجربة متكاملة.",
+          heading: "أهلاً، أنا السيد المغربي. أحب تحويل الأفكار البسيطة إلى تجارب رقمية لها شخصية.",
+          paragraph1: "أعمل على تصميم وتطوير المواقع والواجهات الرقمية مع اهتمام كبير بالتفاصيل، سهولة الاستخدام وسرعة الأداء.",
+          paragraph2: "بالنسبة لي، الموقع الجيد ليس مجرد كود يعمل، بل تجربة يشعر المستخدم أنها مصممة خصيصاً له."
+        },
+
+        // الإحصائيات
+        stats: {
+          projects: "مشروع",
+          technologies: "تقنية",
+          details: "% اهتمام بالتفاصيل",
+          creativity: "ساعة إبداع"
+        },
+
+        // المهارات
+        skills: {
+          eyebrow: "مهاراتي",
+          titlePart1: "الأدوات التي",
+          titlePart2: "أستخدمها",
+          html: "بناء واجهات نظيفة، متجاوبة وسريعة مع اهتمام بالتفاصيل البصرية.",
+          javascript: "إضافة التفاعل والحركة والمنطق الذكي للتطبيقات والمواقع.",
+          android: "تطوير تطبيقات Android وتجارب مخصصة للموبايل.",
+          ai: "دمج الذكاء الاصطناعي والأتمتة داخل المشاريع الرقمية.",
+          firebase: "قواعد البيانات، المصادقة، التخزين والخدمات السحابية.",
+          uiux: "تصميم واجهات تركز على المستخدم وتجمع بين الجمال وسهولة الاستخدام."
+        },
+
+        // المشاريع
+        projects: {
+          eyebrow: "أعمال مختارة",
+          titlePart1: "أعمال",
+          titlePart2: "مختارة",
+          description: "مجموعة من الأفكار والمشاريع التي تعكس طريقة تفكيري في التصميم والتطوير."
+        },
+
+ // المشروع الأول
+project1: {
+  title: "اكتشف مصر",
+  description: "تجربة رقمية لاستكشاف الأماكن والمعالم السياحية في مصر."
+},
+
+// المشروع الثاني
+project2: {
+  title: "التغيرات المناخية",
+  description: "مشروع بصري وتوعوي يوضح مفهوم التغيرات المناخية وتأثيرها على البيئة."
+},
+
+// المشروع الثالث
+project3: {
+  title: "تصاميم Canva",
+  description: "مجموعة من التصميمات البصرية الإبداعية التي تم تنفيذها باستخدام Canva."
+},
+        // طريقة العمل
+        process: {
+          eyebrow: "طريقة العمل",
+          titlePart1: "من الفكرة إلى",
+          titlePart2: "الواقع",
+          step1Title: "الفكرة",
+          step1Text: "أفهم المشكلة والهدف قبل البدء في أي تصميم أو كود.",
+          step2Title: "التصميم",
+          step2Text: "أحول الفكرة إلى تجربة بصرية واضحة ومريحة للمستخدم.",
+          step3Title: "التطوير",
+          step3Text: "أبني المنتج بكود منظم وسريع وقابل للتطوير.",
+          step4Title: "الإطلاق",
+          step4Text: "اختبار، تحسين، ثم إطلاق تجربة جاهزة للاستخدام الحقيقي."
+        },
+
+        // الخدمات
+        services: {
+          eyebrow: "الخدمات",
+          titlePart1: "ماذا",
+          titlePart2: "أقدم؟"
+        },
+
+        // الخدمة الأولى
+        service1: {
+          title: "تصميم مواقع",
+          text: "مواقع عصرية ومتجاوبة مصممة حول هوية المشروع."
+        },
+
+        // الخدمة الثانية
+        service2: {
+          title: "تطوير الواجهات",
+          text: "تحويل التصميم إلى تجربة حقيقية سريعة وتفاعلية."
+        },
+
+        // الخدمة الثالثة
+        service3: {
+          title: "حلول رقمية",
+          text: "بناء أدوات وأنظمة مخصصة لحل مشاكل حقيقية."
+        },
+
+        // الخدمة الرابعة
+        service4: {
+          title: "الذكاء الاصطناعي",
+          text: "إضافة قدرات ذكية تجعل المنتجات أكثر فائدة."
+        },
+
+        // التواصل
+        contact: {
+          eyebrow: "لنعمل معاً",
+          title: "عندك فكرة؟<br>خلينا نبنيها.",
+          description: "سواء كان لديك مشروع جديد، فكرة تطبيق، موقع أو تجربة رقمية مختلفة — يسعدني تحويلها إلى شيء حقيقي.",
+          button: "ابدأ محادثة"
+        },
+
+        // التذييل
+        footer: {
+          copyright: "© 2026 — تصميم وتطوير بواسطة السيد المغربي"
+        }
+
+      },
+
+
+      // ==================== اللغة الإنجليزية ====================
+      en: {
+
+        // Page settings
+        page: {
+          title: "Elsayd Elmaghraby — Portfolio",
+          metaDescription: "Elsayd Elmaghraby — Creative Designer & Developer"
+        },
+
+        // Navigation
+        nav: {
+          home: "Home",
+          about: "About",
+          skills: "Skills",
+          projects: "Projects",
+          services: "Services",
+          contact: "Contact"
+        },
+
+        // Hero Section
+        hero: {
+          eyebrow: "Creative Designer & Developer",
+          firstName: "Elsayd",
+          lastName: "Elmaghraby",
+          description: "I create digital experiences that combine refined design, smart details and fast performance — from the first idea to the final product.",
+          exploreBtn: "Explore My Work",
+          contactBtn: "Contact Me",
+          creativeMind: "Creative Mind",
+          buildingIdeas: "Building Ideas"
+        },
+
+        // About Section
+        about: {
+          eyebrow: "About Me",
+          titlePart1: "Behind Every",
+          titlePart2: "Idea",
+          intro: "I don't treat design and development as separate tools. I see them as one way to create a complete digital experience.",
+          heading: "Hi, I'm Elsayd Elmaghraby. I love turning simple ideas into digital experiences with personality.",
+          paragraph1: "I design and develop websites and digital interfaces with a strong focus on details, usability and performance.",
+          paragraph2: "For me, a great website is not just code that works. It is an experience that feels intentionally designed for its users."
+        },
+
+        // Stats
+        stats: {
+          projects: "Projects",
+          technologies: "Technologies",
+          details: "% Attention to Detail",
+          creativity: "Hours of Creativity"
+        },
+
+        // Skills
+        skills: {
+          eyebrow: "My Skills",
+          titlePart1: "Tools I",
+          titlePart2: "Use",
+          html: "Building clean, responsive and fast interfaces with strong visual attention to detail.",
+          javascript: "Adding interaction, motion and intelligent logic to websites and applications.",
+          android: "Developing Android applications and custom mobile experiences.",
+          ai: "Integrating artificial intelligence and automation into digital products.",
+          firebase: "Databases, authentication, storage and cloud services.",
+          uiux: "Designing user-focused interfaces that balance beauty and usability."
+        },
+
+        // Projects
+        projects: {
+          eyebrow: "Selected Work",
+          titlePart1: "Selected",
+          titlePart2: "Work",
+          description: "A collection of ideas and projects that reflect my approach to design and development."
+        },
+
+      // Project 1
+project1: {
+  title: "Discover Egypt",
+  description: "A digital experience for exploring Egypt’s landmarks, destinations and tourist attractions."
+},
+
+// Project 2
+project2: {
+  title: "Climate Change",
+  description: "A visual and educational project exploring climate change and its impact on the environment."
+},
+
+// Project 3
+project3: {
+  title: "Canva Designs",
+  description: "A collection of creative visual designs created using Canva."
+},
+
+        // Process
+        process: {
+          eyebrow: "My Process",
+          titlePart1: "From Idea To",
+          titlePart2: "Reality",
+          step1Title: "Idea",
+          step1Text: "I understand the problem and goal before starting any design or code.",
+          step2Title: "Design",
+          step2Text: "I turn the idea into a clear and comfortable visual experience.",
+          step3Title: "Development",
+          step3Text: "I build the product with clean, fast and scalable code.",
+          step4Title: "Launch",
+          step4Text: "Test, refine and launch a polished experience ready for real users."
+        },
+
+        // Services
+        services: {
+          eyebrow: "Services",
+          titlePart1: "What I",
+          titlePart2: "Offer"
+        },
+
+        // Service 1
+        service1: {
+          title: "Web Design",
+          text: "Modern responsive websites designed around the project's identity."
+        },
+
+        // Service 2
+        service2: {
+          title: "Frontend Development",
+          text: "Turning designs into fast, interactive and real digital experiences."
+        },
+
+        // Service 3
+        service3: {
+          title: "Digital Solutions",
+          text: "Building custom tools and systems designed to solve real problems."
+        },
+
+        // Service 4
+        service4: {
+          title: "Artificial Intelligence",
+          text: "Adding intelligent capabilities that make digital products more useful."
+        },
+
+        // Contact
+        contact: {
+          eyebrow: "Let's Work Together",
+          title: "Have an idea?<br>Let's build it.",
+          description: "Whether you have a new project, an app idea, a website or a different digital experience — I'd love to turn it into something real.",
+          button: "Start a Conversation"
+        },
+
+        // Footer
+        footer: {
+          copyright: "© 2026 — Designed & Developed by Elsayd Elmaghraby"
+        }
+
+      }
+
+    };
+
+
+    /* =====================================================
+       GET TRANSLATION - استخراج الترجمة من الكائن
+    ===================================================== */
+
+    function getTranslation(object, path) {
+      return path.split(".").reduce((result, key) => result?.[key], object);
+    }
+
+
+    /* =====================================================
+       CHANGE LANGUAGE - تغيير اللغة
+    ===================================================== */
+
+    function setLanguage(language) {
+
+      const data = translations[language];
+      if (!data) return;
+
+      // تغيير اتجاه الصفحة
+      document.documentElement.lang = language;
+      document.documentElement.dir = language === "ar" ? "rtl" : "ltr";
+
+      // إضافة/إزالة class للغة الإنجليزية
+      document.body.classList.toggle("english", language === "en");
+
+      // تطبيق الترجمة على جميع العناصر
+      document.querySelectorAll("[data-i18n]").forEach(element => {
+        const key = element.dataset.i18n;
+        const value = getTranslation(data, key);
+        if (value !== undefined) {
+          element.innerHTML = value;
+        }
+      });
+
+      // عنوان الصفحة
+      document.title = data.page.title;
+
+      // وصف الصفحة (Meta)
+      document.getElementById("metaDescription").setAttribute("content", data.page.metaDescription);
+
+      // زر اللغة
+      const languageBtn = document.getElementById("languageBtn");
+      languageBtn.textContent = language === "ar" ? "EN" : "AR";
+
+      // حفظ اللغة
+      localStorage.setItem("portfolio-language", language);
+
+      // إغلاق القائمة
+      document.getElementById("navLinks").classList.remove("open");
+      document.querySelector("#menuBtn .material-symbols-outlined").textContent = "menu";
+    }
+
+
+    /* =====================================================
+       LANGUAGE BUTTON - زر تبديل اللغة
+    ===================================================== */
+
+    document.getElementById("languageBtn").addEventListener("click", () => {
+      const current = localStorage.getItem("portfolio-language") || "ar";
+      setLanguage(current === "ar" ? "en" : "ar");
+    });
+
+
+    /* =====================================================
+       LOAD LANGUAGE - تحميل اللغة المحفوظة
+    ===================================================== */
+
+    const savedLanguage = localStorage.getItem("portfolio-language");
+    setLanguage(savedLanguage || "ar");
+
+
+    /* =====================================================
+       DARK MODE - الوضع الليلي
+    ===================================================== */
+
+    const themeBtn = document.getElementById("themeBtn");
+    const savedTheme = localStorage.getItem("portfolio-theme");
+
+    if (savedTheme === "dark") {
+      document.body.classList.add("dark");
+    }
+
+    function updateThemeIcon() {
+      const icon = themeBtn.querySelector(".material-symbols-outlined");
+      icon.textContent = document.body.classList.contains("dark") ? "light_mode" : "dark_mode";
+    }
+
+    updateThemeIcon();
+
+    themeBtn.addEventListener("click", () => {
+      document.body.classList.toggle("dark");
+      localStorage.setItem("portfolio-theme", document.body.classList.contains("dark") ? "dark" : "light");
+      updateThemeIcon();
+    });
+
+
+    /* =====================================================
+       MOBILE MENU - القائمة في الهواتف
+    ===================================================== */
+
+    const menuBtn = document.getElementById("menuBtn");
+    const navLinks = document.getElementById("navLinks");
+
+    menuBtn.addEventListener("click", () => {
+      navLinks.classList.toggle("open");
+      const icon = menuBtn.querySelector(".material-symbols-outlined");
+      icon.textContent = navLinks.classList.contains("open") ? "close" : "menu";
+    });
+
+    document.querySelectorAll(".nav-links a").forEach(link => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("open");
+        menuBtn.querySelector(".material-symbols-outlined").textContent = "menu";
+      });
+    });
+
+
+    /* =====================================================
+       SCROLL REVEAL - ظهور العناصر عند التمرير
+    ===================================================== */
+
+    const revealObserver = new IntersectionObserver(
+      entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("active");
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: .12 }
+    );
+
+    document.querySelectorAll(".reveal").forEach(element => {
+      revealObserver.observe(element);
+    });
+
+
+    /* =====================================================
+       COUNTERS - عدادات الأرقام
+    ===================================================== */
+
+    const counters = document.querySelectorAll(".stat-number");
+    let countersStarted = false;
+
+    const counterObserver = new IntersectionObserver(
+      entries => {
+        if (entries[0].isIntersecting && !countersStarted) {
+          countersStarted = true;
+          counters.forEach(counter => {
+            const target = Number(counter.dataset.target);
+            const duration = 1300;
+            const start = performance.now();
+
+            function animate(time) {
+              const progress = Math.min((time - start) / duration, 1);
+              counter.textContent = Math.floor(progress * target);
+              if (progress < 1) {
+                requestAnimationFrame(animate);
+              }
+            }
+            requestAnimationFrame(animate);
+          });
+        }
+      },
+      { threshold: .4 }
+    );
+
+    const stats = document.querySelector(".stats");
+    if (stats) {
+      counterObserver.observe(stats);
+    }
+
+
+    /* =====================================================
+       ACTIVE NAV - تحديد القسم النشط
+    ===================================================== */
+
+    const sections = document.querySelectorAll("main section[id]");
+    const navItems = document.querySelectorAll(".nav-links a");
+
+    window.addEventListener("scroll", () => {
+      let current = "";
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop - 180;
+        if (window.scrollY >= sectionTop) {
+          current = section.id;
+        }
+      });
+      navItems.forEach(link => {
+        link.style.color = "";
+        if (link.getAttribute("href") === "#" + current) {
+          link.style.color = "var(--text)";
+        }
+      });
+    });
+
+
+    /* =====================================================
+       MAGNETIC BUTTON - تأثير مغناطيسي على الأزرار
+    ===================================================== */
+
+    document.querySelectorAll(".btn").forEach(button => {
+      button.addEventListener("mousemove", event => {
+        const rect = button.getBoundingClientRect();
+        const x = event.clientX - rect.left - rect.width / 2;
+        const y = event.clientY - rect.top - rect.height / 2;
+        button.style.transform = `translate(${x * .08}px, ${y * .08}px)`;
+      });
+      button.addEventListener("mouseleave", () => {
+        button.style.transform = "";
+      });
+    });
+
+
+    /* =====================================================
+       LOADER - شاشة التحميل
+    ===================================================== */
+
+    window.addEventListener("load", () => {
+      setTimeout(() => {
+        document.getElementById("loader").classList.add("hide");
+      }, 700);
+    });
+
+  </script>
+
+</body>
+
+</html>
