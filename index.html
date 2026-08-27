@@ -3142,6 +3142,59 @@ body.dark .btn-outline:hover {
     font-size: 10px;
   }
 }
+    /* =====================================================
+   MOBILE HERO FIX
+===================================================== */
+
+@media (max-width: 950px) {
+
+  .hero-grid {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    gap: 40px !important;
+  }
+
+  .hero-content {
+    order: 1 !important;
+    width: 100% !important;
+    text-align: center !important;
+  }
+
+  .hero-visual {
+    order: 2 !important;
+    width: 100% !important;
+    min-height: 420px;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+
+}
+
+@media (max-width: 650px) {
+
+  .hero {
+    padding-top: 130px;
+    padding-bottom: 50px;
+  }
+
+  .hero-grid {
+    gap: 30px !important;
+  }
+
+  .hero-content {
+    order: 1 !important;
+  }
+
+  .hero-visual {
+    order: 2 !important;
+    min-height: 350px !important;
+  }
+
+}
   </style>
 
 </head>
