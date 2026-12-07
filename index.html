@@ -2406,7 +2406,9 @@ body.dark {
   }
 
 }
-
+body.dark .about-visual {
+  background: #202A22;;
+}
 
 /* =========================
    DARK OVERLAY
@@ -2947,6 +2949,110 @@ body:not(.dark) .signature {
 /* =====================================================
    DARK MODE COLOR REFINEMENT
 ===================================================== */
+/* Dark Mode - Contact Section */
+body.dark .contact-box {
+    background: #202A22;
+    color: #E5E8D8;
+}
+
+body.dark .contact-box h2 {
+    color: #E5E8D8;
+}
+
+body.dark .contact-box p {
+    color: #B8BEB3;
+}
+
+/* Contact Button */
+body.dark .contact-box .btn {
+    background: #A0A982;
+    color: #202A22;
+    border-color: #A0A982;
+}
+
+body.dark .contact-box .btn:hover {
+    background: #B3BC96;
+    color: #202A22;
+}
+
+/* Social Icons */
+body.dark .contact-box .social {
+    background: rgba(255, 255, 255, 0.035);
+    color: #E5E8D8;
+    border-color: #465343;
+}
+
+/* =========================
+   DARK MODE - FOOTER
+========================= */
+
+body.dark footer {
+    background: #202A22;
+    color: #E5E8D8;
+    border-top: 1px solid #465343;
+}
+
+body.dark .footer-brand {
+    color: #E5E8D8;
+}
+
+body.dark .copyright {
+    color: #B8BEB3;
+    opacity: 0.75;
+}
+
+
+/* =========================
+   DARK MODE - PROJECT IMAGES
+========================= */
+
+/* استبدال التدرج بطبقة تعتيم بلون ثابت */
+body.dark .project::after {
+    background: rgba(12, 18, 13, 0.58);
+}
+
+/* إطار صور المشاريع */
+body.dark .project {
+    border: 1px solid rgba(160, 169, 130, 0.22);
+    background: #202A22;
+}
+
+/* =========================
+   DARK MODE - LOADING SCREEN
+========================= */
+
+body.dark #loader {
+    background: #202A22;
+}
+
+body.dark .loader-content {
+    color: #E5E8D8;
+}
+
+body.dark .loader-logo {
+    border: 1px solid #465343;
+    background: #29352B;
+    box-shadow: 0 0 25px rgba(160, 169, 130, 0.10);
+}
+
+body.dark .loader-name {
+    color: #E5E8D8;
+    opacity: 0.8;
+}
+
+body.dark .contact-box .social i {
+    color: #E5E8D8;
+}
+
+body.dark .contact-box .social:hover {
+    background: #A0A982;
+    color: #202A22;
+    border-color: #A0A982;
+}
+
+body.dark .contact-box .social:hover i {
+    color: #202A22;
+}
 
 body.dark .about,
 body.dark .services {
